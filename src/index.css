@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f172a;
+  --color-accent: #22d3ee;
+}
+
+/* Base styles for the body */
+@layer base {
+  body {
+    background-color: #0f172a;
+    color: white;
+    margin: 0;
+    font-family: sans-serif;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
